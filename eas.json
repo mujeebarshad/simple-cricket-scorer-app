@@ -1,0 +1,11 @@
+{
+  "build": {
+    "production": {
+      "distribution": "internal"
+    },
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    }
+  }
+}
